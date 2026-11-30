@@ -57,27 +57,8 @@ In all these cases the file is **not** changed.
 
 - `main.py` — the program (Python, no extra libraries needed)
 - `date.txt` — the input file (example from the lab)
-- `jira-tasks.md` — the Jira project, tasks and Bug, ready to copy into Jira
 - `README.md` — this file
 
-## Jira — what to do (details in `jira-tasks.md`)
-
-1. Create a **Kanban project** in Jira named **Laboratory 6**.
-2. Create 3 tasks: *Implement Insertion Sort*, *Implement Merge Sort*,
-   *Read date.txt, select the algorithm and write the result*.
-   Each task has a title and a description.
-3. Move each task **To Do → In Progress → Done** while you work.
-4. Create 1 **Bug** item for a problem found while testing
-   (the duplicate-result bug — see `jira-tasks.md`):
-   steps to reproduce, expected result, actual result.
-
-## GitHub — what to do
-
-1. On GitHub, create a **public** repository named **`hicham_lab_06`**
-   (the lab asks for `nume_lab_06`, with `nume` replaced by your own name).
-2. Upload these files: `main.py`, `date.txt`, `README.md`
-   (and `jira-tasks.md` if you want).
-3. The repository must contain Python code — `main.py` is the program.
 
 ## Tested
 
